@@ -564,7 +564,7 @@ section[id] {
     aspect-ratio: 1 / 1;
     border-radius: 50%;
     border: 1px solid var(--border-strong);
-    background-image: url('images/kevin-profile.jpg');
+    background-image: url('images/kevin-profile-portrait.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
