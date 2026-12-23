@@ -48,10 +48,31 @@
 }
 
 /* Base Styles - Modern Dark Theme */
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: var(--dark-bg);
     color: var(--gray-light);
     font-family: 'Montserrat', sans-serif;
+    margin: 0;
+}
+
+section[id] {
+    scroll-margin-top: 90px;
+}
+
+footer {
+    background-color: var(--secondary-dark);
+    color: var(--gray);
+    text-align: center;
+    padding: var(--space-lg) 0;
+    border-top: 2px solid var(--primary-color);
+    font-size: 0.9rem;
+}
+
+footer p {
     margin: 0;
 }
 
@@ -248,9 +269,15 @@ a:hover {
     left: 0;
     width: 100%;
     height: 100%;
+    pointer-events: none;
     background: 
         radial-gradient(circle at 20% 50%, rgba(52, 152, 219, 0.15) 0%, transparent 50%),
         radial-gradient(circle at 80% 20%, rgba(46, 204, 113, 0.1) 0%, transparent 50%);
+}
+
+.portfolio-hero .container {
+    position: relative;
+    z-index: 1;
 }
 
 .hero-content {
