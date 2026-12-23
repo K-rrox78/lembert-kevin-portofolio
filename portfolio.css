@@ -884,15 +884,6 @@ main > section:not(.portfolio-hero) h2::before {
     font-weight: 600;
 }
 
-.timeline-content h3 .role-alt {
-    display: block;
-    margin-top: 0.3rem;
-    color: var(--text-muted);
-    font-size: 0.78em;
-    font-weight: 500;
-    line-height: 1.4;
-}
-
 .timeline-content h4 {
     margin: 0 0 1rem;
     color: var(--text-muted);
