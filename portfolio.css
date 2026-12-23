@@ -858,6 +858,7 @@ main > section:not(.portfolio-hero) h2::before {
     display: inline-flex;
     flex-wrap: wrap;
     align-items: center;
+    gap: 0.35rem;
     margin-bottom: 0.85rem;
     padding: 0.3rem 0.75rem;
     border-radius: var(--radius-pill);
